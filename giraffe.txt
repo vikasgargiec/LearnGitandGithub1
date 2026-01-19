@@ -1,3 +1,5 @@
 this is giraffe
 giraffe is tall now
 camel joined Zebra
+giraffe is a wild animal
+giraffe is tall now
