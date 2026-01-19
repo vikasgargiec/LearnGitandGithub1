@@ -1,2 +1,3 @@
 this is giraffe
 giraffe is a wild animal
+giraffe is tall now
